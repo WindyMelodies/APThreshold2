@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+            font-size: 14px;
+            color: #333;
+            margin: 0;
+            padding: 10px;
+        }
+        p {
+            margin: 0 0 10px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p>Dynamic threshold model:</p>
+
+    <math display="block">
+        <msub>
+            <mi>&tau;</mi>
+            <mi>&theta;</mi>
+        </msub>
+
+        <mfrac>
+            <mstyle mathsize="14px">
+                <mrow><mn>d</mn><mi>&theta;</mi></mrow>
+            </mstyle>
+            <mstyle mathsize="14px">
+                <mrow><mn>d</mn><mi>t</mi></mrow>
+            </mstyle>
+        </mfrac>
+
+        <mn>=</mn>
+
+        <msub>
+            <mi>&theta;</mi>
+            <mi>&infin;</mi>
+        </msub>
+        <mn>(</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mn>)</mn>
+        <mn>&minus;</mn>
+        <mi>&theta;</mi>
+    </math>
+
+    <math display="block">
+        <msub>
+            <mi>&theta;</mi>
+            <mi>&infin;</mi>
+        </msub>
+        <mn>(</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mn>)=</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>T</mi>
+        </msub>
+        <mn>,</mn>
+        <mspace width="0.5em"/>
+        <mn>if</mn>
+        <mspace width="0.5em"/>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mo>&lt;</mo>
+        <msub>
+            <mi>V</mi>
+            <mi>i</mi>
+        </msub>
+    </math>
+
+    <math display="block">
+        <msub>
+            <mi>&theta;</mi>
+            <mi>&infin;</mi>
+        </msub>
+        <mn>(</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mn>)=</mn>
+
+        <mfrac>
+            <mstyle mathsize="14px">
+                <mrow>
+                    <msub>
+                        <mi>k</mi>
+                        <mi>a</mi>
+                    </msub>
+                </mrow>
+            </mstyle>
+            <mstyle mathsize="14px">
+                <mrow>
+                    <msub>
+                        <mi>k</mi>
+                        <mi>i</mi>
+                    </msub>
+                </mrow>
+            </mstyle>
+        </mfrac>
+        <mn>(</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mn>&minus;</mn>
+        <msub>
+            <mi>V</mi>
+            <mi>i</mi>
+        </msub>
+        <mn>)</mn>
+        <mo>&plus;</mo>
+        <msub>
+            <mi>V</mi>
+            <mi>T</mi>
+        </msub>
+        <mn>,</mn>
+        <mspace width="0.5em"/>
+        <mn>if</mn>
+        <mspace width="0.5em"/>
+        <msub>
+            <mi>V</mi>
+            <mi>m</mi>
+        </msub>
+        <mo>&gt;</mo>
+        <msub>
+            <mi>V</mi>
+            <mi>i</mi>
+        </msub>
+    </math>
+
+</body>
+</html>

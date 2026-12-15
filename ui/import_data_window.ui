@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>import_datas_widget</class>
+ <widget class="QWidget" name="import_datas_widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>297</width>
+    <height>469</height>
+   </rect>
+  </property>
+  <property name="acceptDrops">
+   <bool>true</bool>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_physiological_datas_widget" stretch="0,0">
+   <property name="spacing">
+    <number>2</number>
+   </property>
+   <property name="leftMargin">
+    <number>3</number>
+   </property>
+   <property name="topMargin">
+    <number>3</number>
+   </property>
+   <property name="rightMargin">
+    <number>3</number>
+   </property>
+   <property name="bottomMargin">
+    <number>3</number>
+   </property>
+   <item>
+    <widget class="QGroupBox" name="groupBox_import_abf_file">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>16777215</width>
+       <height>16777215</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QGroupBox {
+    border: 2px solid #829aa0; /* 设置2px的边框颜色 */
+    border-radius: 5px;        /* 设置圆角 */
+    margin-top: 10px;          /* 标题与内容的距离 */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;  /* 标题的来源 */
+    subcontrol-position: top left; /* 标题位置 */
+    padding: 0 3px;  /* 为标题添加左右内边距 */
+ 
+    color: black;             /* 标题的文字颜色 */
+    font-weight: bold;          /* 标题的加粗 */
+}</string>
+     </property>
+     <property name="title">
+      <string>Spike train import</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="0" column="0">
+       <widget class="QPushButton" name="pushButton_batch_import">
+        <property name="text">
+         <string>Batch import</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupBox">
+     <property name="styleSheet">
+      <string notr="true">QGroupBox {
+    border: 2px solid #829aa0; /* 设置2px的边框颜色 */
+    border-radius: 5px;        /* 设置圆角 */
+    margin-top: 10px;          /* 标题与内容的距离 */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;  /* 标题的来源 */
+    subcontrol-position: top left; /* 标题位置 */
+    padding: 0 3px;  /* 为标题添加左右内边距 */
+ 
+    color: black;             /* 标题的文字颜色 */
+    font-weight: bold;          /* 标题的加粗 */
+}</string>
+     </property>
+     <property name="title">
+      <string>Imported recordings</string>
+     </property>
+     <layout class="QGridLayout" name="gridLayout">
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>9</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item row="0" column="0">
+       <widget class="QListWidget" name="listWidget_imported_recordings"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

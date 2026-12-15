@@ -1,0 +1,16 @@
+name: APThreshold
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scikit-learn
+  - pandas
+  - h5py
+  - pip
+  - pip:
+      - unicodeit
+      - scipy
+      - cma
+      - pyside6
+      - matplotlib

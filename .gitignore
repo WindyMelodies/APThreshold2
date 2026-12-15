@@ -1,0 +1,44 @@
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+
+# Build & packaging artifacts
+build/
+dist/
+*.spec
+generate_exe_file.py
+
+# Runtime outputs & logs
+results/
+Results/
+outcmaes/
+*.db
+*.log
+*.pkl
+
+# Local backups, temporary & test folders
+.ignore/
+adhoc/
+backup/
+temp/
+test_data/
+numba_test_data/
+specimen_609492577/
+example_diff_spike_mode/
+单元测试/
+神经元模型校验/
+
+# Local archives, notes & untracked data files
+*.zip
+*.docx
+ephys_features.csv
+manifest.json
+data/
+
+# Backup files inside ui/ and utils/
+ui/backup/
+*_bac.py
+*_bak.py
+*_bac.ui
