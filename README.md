@@ -1,59 +1,47 @@
-# Action potential threshold dynamics analyzer (APThreshold)
+# APThreshold 2
 
 ## Overview
-The action potential (AP) threshold controls spike initiation in single neurons and exhibits
-considerable variability with recent firing history and input properties. Spike threshold dynamics enables neurons
-to perform temporally precise coding. Quantifying and analyzing threshold dynamics usually requires multiple
-ad-hoc programming, that is, obtaining APs, identifying threshold voltage, calculating spike features, and data
-visualization. To facilitate analysis efficiency, we present the AP threshold dynamics analyzer (APThreshold),
-which is a Python-based software tool with a user-friendly graphic user interface (GUI). We
-implement the waveform curvature-based and ramp stimulation-based methods for threshold identification in
-the software. The GUI is designed as an interactive tool, which enables users to visualize the data in a point-and-click manner and customize the coordinate axes of each plot without programming. This endows APThreshold
-with the ability to examine the relationship between threshold voltage and spike features and analyze its
-underlying biophysical basis. We provide three example workflows of how to use our software to
-quantify the threshold dynamics in biophysical models or experimental recordings. The example results validate
-the functionality and efficiency of the software in identifying spike threshold with the implemented methods.
-Significance. APThreshold could be applied as an effective tool to analyze the threshold variability across cell
-types.
+Spike threshold variability influences the temporally precise encoding of input signals in neurons, with its adaptation to membrane potential serving as a key mechanism underlying this variability. Dynamic threshold models can predict threshold trajectories and spike timing directly from experimentally recorded membrane voltage, providing an effective means of quantifying threshold adaptation. However, performing threshold adaptation modeling across large-scale recordings typically involves complex ad-hoc programming, high computational cost, and cumbersome data management. In this study, we developed APThreshold 2 to support batch parametric modeling and analysis of spike threshold adaptation without programming. The software integrates three dynamic threshold models and provides a complete batch modeling workflow that comprises data import, action potential extraction, spike timing measurement, threshold model fitting, and model performance evaluation. APThreshold 2 employs an SQLite database to manage raw membrane voltage and resulting data, and utilizes Numba just-in-time compilation to accelerate the numerical solving of the threshold models. We provide three application examples of how to utilize our software to optimize threshold model parameters on either simulated or experimental voltage traces. Our results demonstrated that APThreshold 2 could serve as an effective and convenient tool for capturing spike threshold adaptation to membrane voltage across cell types. 
+
 
 ## Features
-- Simulate biophysical models
-- Import experimental recordings
-- Quantify and analyze spike threshold dynamics
+- Model and analyze spike threshold adaptation
+- Fit dynamic threshold model in batches
+- Predict spike timing in multiple recordings
 - Visualize data in a point-and-click manner
 - Graphical user interface (GUI)
 
 ## Installation
 The software supports installation and execution across multiple operating systems (Windows, Linux, and
-macOS). We provide two options to launch APThreshold: (1) Clone the [source code](https://github.com/WindyMelodies/APThreshold.git) and run it in a Python environment. (2)  Run the pre-built APThreshold.exe file for quick execution on Windows.
+macOS). We provide two options to launch APThreshold 2: (1) Clone the [source code](https://github.com/WindyMelodies/APThreshold2.git) and run it in a Python environment. (2)  Run the pre-built APThreshold2.exe file for quick execution on Windows.
 ### Option 1: Running from Source Code (All Platforms)
-We recommend using Anaconda to deploy the Python environment for APThreshold.
+We recommend using Anaconda to deploy the Python environment for APThreshold2.
 1. Install Anaconda and Git  
     Download Anaconda from https://www.anaconda.com/download/success.  
     Download Git from https://git-scm.com/downloads.  
-2. Clone the APThreshold Repository    
+2. Clone the APThreshold 2 Repository    
     Open a terminal or command prompt and run:
     ```commandline
-   git clone https://github.com/WindyMelodies/APThreshold.git
+   git clone https://github.com/WindyMelodies/APThreshold2.git
    ```
 3. Set up conda environment  
     
     ```commandline
     conda env create --file environment.yml
-    conda activate APThreshold
+    conda activate APThreshold2
     ```
-4. Run APThreshold
+4. Run APThreshold 2
     ```commandline
-   cd APThreshold
+   cd APThreshold2
    python main.py
    ```
 
 ### Option 2: Running as a Standalone .exe File (Windows Only)
 1. Download the executable  
-    [APThreshold.zip](https://github.com/WindyMelodies/APThreshold/releases/download/v1.0.0/APThreshold.zip)(contains the standalone version of APThreshold)
+    [APThreshold2.zip]()(contains the standalone version of APThreshold2)
 2. Extract the .zip file  
-3. Run APThreshold  
-    Click the 'APThreshold.exe' file.
+3. Run APThreshold 2  
+    Click the 'APThreshold2.exe' file.
     
 
 
@@ -66,10 +54,10 @@ If you have issues, please contact us at guoshengyi@tju.edu.cn or pengzhanzhang@
 
 ## Cite
 
-If our software is helpful to your research, please cite the following reference in which we present APThreshold and demonstrate its ability with several use cases:
->G.S. Yi, P.Z. Zhang, R.F. Bai, APThreshold: A software tool for quantifying and analyzing action potential threshold dynamics, Neurocomputing 650 (2025) 130894. doi: https://doi.org/10.1016/j.neucom.2025.130894.
+If our software is helpful to your research, please cite the following reference in which we present APThreshold2 and demonstrate its ability with several use cases:
+>XXX
 ## Author
-Guosheng Yi, Pengzhan Zhang and Ruifeng Bai*  
+Pengzhan Zhang and Guosheng Yi*  
 School of Electrical and Information Engineering, Tianjin University, Tianjin, People’s Republic of China
 
 ## License

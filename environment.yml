@@ -1,4 +1,4 @@
-name: APThreshold
+name: APThreshold2
 channels:
   - defaults
 dependencies:
