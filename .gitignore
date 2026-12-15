@@ -11,8 +11,8 @@ dist/
 generate_exe_file.py
 
 # Runtime outputs & logs
-results/
-Results/
+results/*
+!results/.gitkeep
 outcmaes/
 *.db
 *.log
@@ -35,7 +35,9 @@ example_diff_spike_mode/
 *.docx
 ephys_features.csv
 manifest.json
-data/
+data/*
+!data/.gitkeep
+
 
 # Backup files inside ui/ and utils/
 ui/backup/
