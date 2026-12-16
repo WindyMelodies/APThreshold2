@@ -493,9 +493,12 @@ class ConfigureEquationParametersWindow(QDialog, Ui_ConfigureEquationParametersW
         logger_dict = iteration_records
         safe_rec_name = rec_name.replace('/', '_').replace('\\', '_')
         pickle_filename = f"{safe_rec_name}_run.pkl"
-        pickle_filepath = os.path.join(os.path.join('Results', config.batch_dir_name, 'logger_data'), pickle_filename)
-        with open(pickle_filepath, 'wb') as f:
-            pickle.dump(logger_dict, f)
+        if config.batch_dir_name:
+            logger_dir = os.path.join('Results', config.batch_dir_name, 'logger_data')
+            if os.path.exists(logger_dir):
+                pickle_filepath = os.path.join(logger_dir, pickle_filename)
+                with open(pickle_filepath, 'wb') as f:
+                    pickle.dump(logger_dict, f)
         return 1, _logger
 
     def handle_batch_plots_in_main_thread(self, batch_recordings, fitted_results_equation_paras, fitted_results_gamma_factor, vth_pred_info):
