@@ -14,7 +14,7 @@ Spike threshold variability influences the temporally precise encoding of input 
 ## Installation
 The software supports installation and execution across multiple operating systems (Windows, Linux, and
 macOS). We provide two options to launch APThreshold 2: (1) Clone the [source code](https://github.com/WindyMelodies/APThreshold2.git) and run it in a Python environment. (2)  Run the pre-built APThreshold2.exe file for quick execution on Windows.
-### Option 1: Running from Source Code (All Platforms)
+### Running APThreshold 2 from Source Code (All Platforms)
 We recommend using Anaconda to deploy the Python environment for APThreshold2.
 1. Install Anaconda and Git  
     Download Anaconda from https://www.anaconda.com/download/success.  
@@ -35,18 +35,6 @@ We recommend using Anaconda to deploy the Python environment for APThreshold2.
    cd APThreshold2
    python main.py
    ```
-
-### Option 2: Running as a Standalone .exe File (Windows Only)
-1. Download the executable  
-    [APThreshold2.zip]()(contains the standalone version of APThreshold2)
-2. Extract the .zip file  
-3. Run APThreshold 2  
-    Click the 'APThreshold2.exe' file.
-    
-
-
-> **Note:** The standalone version is currently available for Windows only.  
-> For Linux and macOS users, please follow *Option 1: Running from Source Code*.
 
 ## Support
 
